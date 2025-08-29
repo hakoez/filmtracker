@@ -1,0 +1,15 @@
+C:\Users\hakan\film-tracker\backend\FilmTracker.Infrastructure\bin\Debug\net9.0\FilmTracker.Infrastructure.deps.json
+C:\Users\hakan\film-tracker\backend\FilmTracker.Infrastructure\bin\Debug\net9.0\FilmTracker.Infrastructure.dll
+C:\Users\hakan\film-tracker\backend\FilmTracker.Infrastructure\bin\Debug\net9.0\FilmTracker.Infrastructure.pdb
+C:\Users\hakan\film-tracker\backend\FilmTracker.Infrastructure\bin\Debug\net9.0\FilmTracker.Core.dll
+C:\Users\hakan\film-tracker\backend\FilmTracker.Infrastructure\bin\Debug\net9.0\FilmTracker.Core.pdb
+C:\Users\hakan\film-tracker\backend\FilmTracker.Infrastructure\obj\Debug\net9.0\FilmTracker.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\hakan\film-tracker\backend\FilmTracker.Infrastructure\obj\Debug\net9.0\FilmTracker.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hakan\film-tracker\backend\FilmTracker.Infrastructure\obj\Debug\net9.0\FilmTracker.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\hakan\film-tracker\backend\FilmTracker.Infrastructure\obj\Debug\net9.0\FilmTracker.Infrastructure.AssemblyInfo.cs
+C:\Users\hakan\film-tracker\backend\FilmTracker.Infrastructure\obj\Debug\net9.0\FilmTracker.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\hakan\film-tracker\backend\FilmTracker.Infrastructure\obj\Debug\net9.0\FilmTrac.527DAA92.Up2Date
+C:\Users\hakan\film-tracker\backend\FilmTracker.Infrastructure\obj\Debug\net9.0\FilmTracker.Infrastructure.dll
+C:\Users\hakan\film-tracker\backend\FilmTracker.Infrastructure\obj\Debug\net9.0\refint\FilmTracker.Infrastructure.dll
+C:\Users\hakan\film-tracker\backend\FilmTracker.Infrastructure\obj\Debug\net9.0\FilmTracker.Infrastructure.pdb
+C:\Users\hakan\film-tracker\backend\FilmTracker.Infrastructure\obj\Debug\net9.0\ref\FilmTracker.Infrastructure.dll

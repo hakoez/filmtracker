@@ -1,0 +1,99 @@
+/* App.css */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+
+#root {
+  height: 100vh;
+  width: 100vw; /* bunu ekle */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.app-background {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(52, 52, 52);
+}
+.form-container {
+  background: rgb(199, 194, 194);
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  width: 300px;
+}
+
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 4px;
+  color: #333;
+  font-weight: bold;
+}
+
+input {
+  padding: 8px;
+  margin-bottom: 1rem;
+  width: 100%;
+  font-size: 14px;
+  border: 1px solid #6b5555;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+button {
+  padding: 10px;
+  width: 100%;
+  background-color: #1b7a76;
+  color: rgb(255, 255, 255);
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0f6357;
+}
+
+.toggle-button {
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+  border: none;
+  background: none;
+  color: #2fc5cf;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.error-message {
+  color: red;
+  margin-top: 1rem;
+}
+
+.success-message {
+  color: green;
+  margin-top: 1rem;
+}
+
+.token-box {
+  background: #817575;
+  padding: 6px;
+  margin-top: 1rem;
+  word-break: break-word;
+  font-size: 12px;
+  color: #633636;
+}

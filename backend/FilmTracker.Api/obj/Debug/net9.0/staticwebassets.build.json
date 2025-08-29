@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "eThlJtbHyoGPoJ4eSfXL+K5l/3e9y/rGdUDoJk2/If0=",
+  "Source": "FilmTracker.Api",
+  "BasePath": "_content/FilmTracker.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
